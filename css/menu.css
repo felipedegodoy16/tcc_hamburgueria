@@ -1,0 +1,292 @@
+/* Cores */
+:root {
+    --laranja: #ff8400;
+    --antiqw: #faebd7;
+    --laranja-dark: #F77F00;
+    --laranja-light: #ffab52;
+}
+
+/* General */
+
+main.space-top {
+    margin-top: 3em;
+}
+
+.cardapio {
+    scroll-margin-top: 3rem;
+    flex-wrap: wrap;
+}
+
+menu.h1 {
+    color: var(--laranja);
+    -webkit-text-stroke-width: .5px;
+    -webkit-text-stroke-color: #ffdcad;
+}
+
+menu.h2 {
+    color: #F77F00;
+}
+
+.reset {
+    margin: 0;
+}
+
+.cardapio{
+    margin-top: 5.5rem;
+    justify-content: center;
+}
+
+.verti {
+    display: block;
+    margin-top: 1em;
+    width: 100%;
+    color: var(--laranja);
+    text-align: center;
+    letter-spacing: 30px;
+    font-size: 1.5em;
+    font-weight: 700;
+    padding-left: 30px;
+    -webkit-text-stroke-width: .1px;
+    -webkit-text-stroke-color: var(--antiqw);
+}
+
+.teste {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    width: 100%;
+}
+
+p.more-info {
+    width: 1.2em;
+    height: 1.2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: large;
+    border: solid 2px;
+    border-radius: 50%;
+    margin-top: 1em;
+    margin-left: 1em;
+    border-color:  var(--laranja-light);
+    color: var(--laranja-light);
+}
+
+p.more-info:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+    color: var(--laranja-dark);
+    border-color: var(--laranja-dark);
+}
+
+.more-info-veggye {
+    border-color:  rgb(128, 192, 45) !important;
+    color: rgb(128, 192, 45) !important;
+}
+
+.more-info-veggye:hover {
+    color: rgb(35, 145, 13) !important;
+    border-color: rgb(35, 145, 13) !important;
+}
+
+.card-cardapio {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 15px 10px;
+    padding-left: 0;
+    padding-right: 0;
+    border-radius: 30px;
+    border: solid 3px;
+    border-color: var(--laranja-light);
+}
+
+.card-cardapio-bebidas {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 15px 10px;
+    padding-left: 0;
+    padding-right: 0;
+    border-radius: 30px;
+    border: solid 3px;
+    border-color: var(--laranja-light);
+}
+
+.card-cardapio-veggye {
+    border-color: rgb(128, 192, 45) !important;
+}
+
+.card-img-top {
+    width: 70%;
+    height: auto;
+    object-fit: cover;
+}
+
+.card-img-top-bebidas {
+    width: 50%;
+    height: auto;
+    object-fit: cover;
+    margin-bottom: 2em;
+    margin-top: 2em;
+}
+
+.card-body {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.card-title {
+    font-size: 15pt;
+    font-weight: 600;
+    color: var(--laranja-dark);
+}
+
+.card-title-bebidas {
+    font-size: 15pt;
+    font-weight: 600;
+    color: var(--laranja-dark);
+}
+
+.card-title-veggye {
+    color: rgb(35, 145, 13) !important;
+}
+
+p.info {
+    display: none;
+    font-size: 11pt !important;
+    color: var(--laranja-dark);
+}
+
+p.info-veggye {
+    color: rgb(35, 145, 13) !important;
+}
+
+.btn-adicionar {
+    padding: 0 5px 0 5px;
+    color: #FFF;
+    margin-bottom: 1em;
+    border-radius: 5px;
+    background: var(--laranja-dark);
+}
+
+.btn-adicionar:hover {
+    cursor: pointer;
+    color: #FFF;
+    background: var(--laranja-light);
+}
+
+.btn-adicionar-veggye {
+    background: rgb(35, 145, 13) !important;
+}
+
+.btn-adicionar-veggye:hover {
+    color: #FFF;
+    background: rgb(128, 192, 45) !important;
+}
+
+/* Informações do card */
+
+p.informacoes {
+    display: block;
+    text-align: justify;
+    font-size: small;
+    font-family: "Work Sans", Arial, sans-serif;
+    opacity: 1;
+    position: absolute;
+    margin: 10px 0 10px 0;
+    top: 50%;
+    transform: translate(0, -50%);
+    max-width: 80%;
+    animation: aparecer .3s ease-out;
+}
+
+@keyframes aparecer{
+    from {
+        opacity: 0;
+    } to {
+        opacity: 1;
+    }
+}
+
+.info-img {
+    opacity: .1;
+    filter: blur(4px);
+    animation: desaparecer .3s ease-out;
+}
+
+@keyframes desaparecer{
+    from {
+        opacity: 1;
+        filter: blur(0px);
+    } to {
+        opacity: .1;
+        filter: blur(4px);
+    }
+}
+
+.modal-produtos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.obs-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.obs-img {
+    width: 30%;
+    height: auto;
+    margin-right: 2em;
+}
+
+.obs-title {
+    color: var(--laranja-light);
+}
+
+.obs-quantidade {
+    width: 3em;
+    border: 2px solid var(--laranja-light);
+    border-radius: 10px;
+}
+
+.obs-price {
+    color: var(--laranja-dark);
+    margin-bottom: 0;
+    margin-left: 1em;
+}
+
+.obs-qtde-price {
+    display: flex;
+    align-items: center;
+}
+
+.account-menu {
+    margin-bottom: 0;
+}
+
+@media screen and (max-width: 991px) {
+    .verti {
+        letter-spacing: 10px;
+        padding-left: 0;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .obs-body {
+        flex-wrap: wrap;
+    }
+
+    .obs-img {
+        width: 50%;
+        margin-right: 0em;
+        margin-bottom: 1em;
+    }
+}

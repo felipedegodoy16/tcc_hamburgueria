@@ -1,0 +1,141 @@
+:root {
+    --laranja: #ff8400;
+    --antiqw: #faebd7;
+    --laranja-dark: #F77F00;
+    --laranja-light: #ffab52;
+}
+
+th {
+    text-align: center;
+}
+
+.cart-img-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cart-img {
+    width: 4em;
+}
+
+.cart-title {
+    color: var(--laranja-dark);
+}
+
+.obs-cart {
+    margin-top: 1em;
+    font-size: 10pt;
+}
+
+.cart-price {
+    margin-bottom: 1em;
+    padding-top: .5em;
+}
+
+.cart-qtde-remove {
+    display: flex;
+    align-items: center;
+}
+
+.cart-qtde {
+    font-style: italic;
+    font-size: large;
+    margin-bottom: 0;
+    margin-right: 1em;
+}
+
+.btn-remove {
+    background-color: var(--laranja-dark);
+    border-radius: 5px;
+    padding: 5px;
+    margin-left: .2em;
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+}
+
+.btn-remove:hover {
+    background-color: var(--laranja-light);
+}
+
+.icon-remove-cart {
+    color: #FFF;
+}
+
+.btn-cadastrar {
+    background-color: var(--laranja-dark);
+    border: none;
+    border-radius: 5px;
+}
+
+.btn-cadastrar:hover {
+    background-color: var(--laranja-light) !important;
+}
+
+.btn-cancelar {
+    border-radius: 5px;
+    margin-bottom: 0;
+}
+
+.btn-cancelar:hover {
+    background-color: #b6b6b6;
+    color: #FFF;
+}
+
+.rodape-tabela {
+    border-top: 1px solid #ddd;
+}
+
+#total-price {
+    text-align: center;
+    border-top: none;
+}
+
+@media screen and (max-width: 450px) {
+    thead tr th {
+        font-size: 10pt;
+    }
+
+    .cart-img {
+        width: 3em;
+    }
+
+    .cart-title {
+        font-size: 8pt;
+    }
+
+    #obs-cart {
+        margin-top: .5em;
+    }
+
+    .cart-price {
+        font-size: 10pt;
+        margin-bottom: .5em;
+    }
+
+    .icon-remove-cart {
+        font-size: 10pt;
+    }
+}
+
+@media screen and (max-width: 331px) {
+    .cart-img {
+        width: 2.5em;
+    }
+
+    .cart-title {
+        font-size: 5pt;
+    }
+
+    #obs-cart {
+        margin-top: 0;
+    }
+
+    .cart-qtde {
+        font-size: medium;
+    }
+
+    .btn-remove {
+        padding: 2px;
+    }
+}

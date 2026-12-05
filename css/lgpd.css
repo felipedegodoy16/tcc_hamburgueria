@@ -1,0 +1,23 @@
+body {
+    text-align: justify;
+    margin: 5em;
+    font-size: large;
+}
+
+h1 {
+    text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        margin: 2em;
+    }
+
+    h1, h2 {
+        font-size: medium;
+    }
+
+    p {
+        font-size: small;
+    }
+}

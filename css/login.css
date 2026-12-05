@@ -1,0 +1,151 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --laranja: #ff8400;
+    --antiqw: #faebd7;
+    --laranja-dark: #F77F00;
+    --laranja-light: #ffab52;
+  }
+
+body {
+    width: 100dvw;
+    height: 100dvh;
+    display: grid;
+    place-items: center;
+    background-image: url(../images/old/login_old.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+main {
+    display: grid;
+    place-items: center;
+    padding: 0 auto;
+    background: rgba(100, 100, 100, 0.25);
+    box-shadow: 0 8px 32px 0 rgba(43, 44, 50, 0.37);
+    backdrop-filter: blur( 6px );
+    -webkit-backdrop-filter: blur( 6px );
+    background-size: auto;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #fff;
+    font-size: 25pt;
+}
+
+p {
+    color: #fff;
+}
+
+a {
+    color: var(--laranja-dark);
+    transition: all .3s ease-in-out;
+}
+
+a:hover {
+    color: var(--laranja-light);
+    text-decoration: none;
+    transition: all .3s ease-in-out;
+}
+
+.login-center {
+    margin: 0 auto;
+    padding: 3em;
+    display: grid;
+    place-items: center;
+}
+
+.campos-login {
+    margin: 1em 0;
+}
+
+.senha-magica {
+    position: relative;
+}
+
+.olho-magico {
+    position: absolute;
+    top: 32%;
+    right: 1%;
+    cursor: pointer;
+    color: var(--laranja-dark);
+    transition: all .3s ease-in-out; 
+}
+
+.olho-magico:hover {
+    color: var(--laranja-light);
+    transition: all .3s ease-in-out; 
+}
+
+.olho-login {
+    right: 4%;
+}
+
+.btn-acessar {
+    margin: 1em 0;
+    padding: .4em .7em;
+    border-radius: 5px;
+    background-color: var(--laranja-dark);
+    border: none;
+    color: #fff;
+    box-shadow: 2px 2px 5px #3a3a3a;
+    transition: all .3s ease-in-out;
+}
+
+.btn-acessar:hover {
+    background-color: var(--laranja-light);
+    box-shadow: none;
+    transition: all .3s ease-in-out;
+    cursor: pointer;
+}
+
+.modal-backdrop {
+    z-index: 0;
+}
+
+.modal-title {
+    color: var(--laranja);
+}
+
+.form-cadastro {
+    color: var(--laranja);
+}
+
+.input-cadastro {
+    border-color: var(--laranja);
+}
+
+.btn-cadastrar {
+    border-radius: 5px;
+    background-color: var(--laranja-dark);
+    border: none;
+    transition: all .3s ease-in-out;
+}
+
+.btn-cadastrar:hover {
+    background-color: var(--laranja-light);
+    transition: all .3s ease-in-out;
+}
+
+.btn-cancelar {
+    border-radius: 5px;
+    background-color: #000;
+    border: none;
+    transition: all .3s ease-in-out;
+}
+
+.btn-cancelar:hover {
+    background-color: #2b2b2b;
+    transition: all .3s ease-in-out;
+}
+
+@media screen and (max-width: 768px) {
+    .btn-acessar, .campos-login {
+        margin: .5em 0;
+    }
+}

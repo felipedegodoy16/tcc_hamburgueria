@@ -1,0 +1,59 @@
+.parallax {
+    background-size: cover;
+    background-attachment: fixed;
+}
+.center-about {
+    display: flex;
+    align-items: center;
+}
+.img-pessoas {
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.icones-about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icones {
+    width: 14em;
+    height: 14em;
+}
+@media screen and (max-width: 992px) {
+    .center-about {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    img.image-about {
+        max-width: 99dvw;
+    }
+    .icones {
+        width: 12em;
+        height: 12em;
+    }
+}
+@media screen and (max-width: 768px) {
+    .icones {
+        width: 10em;
+        height: 10em;
+    }
+}
+@media screen and (max-width: 635px) {
+    .icones {
+        width: 8em;
+        height: 8em;
+    }
+}
+@media screen and (max-width: 490px) {
+    .icones {
+        width: 6em;
+        height: 6em;
+    }
+}
+@media screen and (max-width: 387px) {
+    .icones {
+        width: 4em;
+        height: 4em;
+    }
+}
